@@ -14,9 +14,8 @@ const CONFIG = {
 
   // Social media page links. Empty ones stay hidden.
   social: {
-    instagram: '',
-    facebook: '',
-    linkedin: '',
+    instagram: '', // e.g. 'https://www.instagram.com/webenzy.digital?cnvx=ajRjMzVyazNpanhv'
+    linkedin: '',  // e.g. 'https://www.linkedin.com/in/webenzy-digital-4a0a24456'
   },
 };
 

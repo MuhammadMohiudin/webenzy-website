@@ -120,7 +120,7 @@ h3 { font-size: 20px; line-height: 30px; font-weight: 600; }
 
 /* ---------- Intro video ---------- */
 .intro { padding-block: 96px 8px; }
-.intro__frame { max-width: 960px; margin: 40px auto 0; padding: 10px; background: #fff; border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 30px 60px -24px rgba(27, 42, 122, .25); }
+.intro__frame { max-width: 720px; margin: 40px auto 0; padding: 10px; background: #fff; border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 30px 60px -24px rgba(27, 42, 122, .25); }
 .intro video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: var(--tint); }
 
 /* ---------- Services ---------- */
@@ -169,12 +169,13 @@ h3 { font-size: 20px; line-height: 30px; font-weight: 600; }
 
 /* ---------- Vision ---------- */
 .vision { padding-block: 104px; }
-.vision__card { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: center; padding: 64px; color: #c9d2f7; background: radial-gradient(circle at 100% 0%, rgba(125, 220, 255, .25), transparent 45%), radial-gradient(circle at 0% 100%, rgba(59, 91, 219, .45), transparent 50%), var(--navy); border-radius: 32px; }
+.vision__card { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: center; padding: 64px; color: #e8edff; background: radial-gradient(circle at 100% 0%, rgba(125, 220, 255, .3), transparent 45%), var(--blue); border-radius: 32px; }
 .eyebrow { font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--sky); }
+.vision .eyebrow { color: #fff; opacity: .85; }
 .vision h2 { margin-top: 12px; color: #fff; }
 .vision__text > p:last-child { margin-top: 18px; font-size: 17px; line-height: 28px; }
 .vision__points { display: grid; gap: 14px; }
-.vision__points li { padding: 20px 24px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .12); border-radius: 16px; }
+.vision__points li { padding: 20px 24px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .2); border-radius: 16px; }
 .vision__points h3 { color: #fff; font-size: 18px; line-height: 27px; }
 .vision__points p { margin-top: 2px; font-size: 15px; line-height: 24px; }
 
@@ -245,11 +246,12 @@ h3 { font-size: 20px; line-height: 30px; font-weight: 600; }
 .footer__grid { display: grid; grid-template-columns: 360px 199px 199px 199px; justify-content: space-between; padding-bottom: 36px; border-bottom: 1px solid rgba(255, 255, 255, .13); }
 .footer__tagline { max-width: 340px; margin-top: 14px; line-height: 24px; }
 .footer h3 { margin-bottom: 8px; font-size: 16px; line-height: 24px; color: #fff; }
-.footer__grid div > a:not(.logo) { display: block; width: fit-content; margin-top: 6px; line-height: 24px; transition: color .2s; }
-.footer__grid div > a:not(.logo):hover { color: #fff; }
-.footer__social { display: flex; gap: 18px; margin-top: 18px; }
-.footer__social a { transition: color .2s; }
-.footer__social a:hover { color: #fff; }
+.footer__grid div > a:not(.logo):not(.social-btn) { display: block; width: fit-content; margin-top: 6px; line-height: 24px; transition: color .2s; }
+.footer__grid div > a:not(.logo):not(.social-btn):hover { color: #fff; }
+.footer__social { display: flex; gap: 12px; margin-top: 20px; }
+.social-btn { display: grid; place-items: center; width: 44px; height: 44px; color: #fff; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16); border-radius: 12px; transition: background-color .2s, transform .2s; }
+.social-btn:hover { background: var(--blue); transform: translateY(-2px); }
+.social-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .footer__copy { margin-top: 38px; font-size: 14px; line-height: 23px; color: #8c97c9; }
 
 /* ---------- Tablet ---------- */
