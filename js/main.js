@@ -13,9 +13,12 @@ const CONFIG = {
   formEndpoint: 'https://script.google.com/macros/s/AKfycbyouMV1AmSDZFeFh6k60RWIfwDZqAO5KOPNWu-rWGZ1S7ThYjupg8LefXlu2qdYFvNU/exec',
 
   // Social media page links. Empty ones stay hidden.
+  // Paste each full link between the quotes, e.g.
+  // instagram: 'https://www.instagram.com/webenzy',
   social: {
-    instagram: '', // e.g. 'https://www.instagram.com/webenzy.digital?cnvx=ajRjMzVyazNpanhv'
-    linkedin: '',  // e.g. 'https://www.linkedin.com/in/webenzy-digital-4a0a24456'
+    instagram: 'https://www.instagram.com/webenzy.digital?cnvx=ajRjMzVyazNpanhv',
+    facebook: '',
+    linkedin: '',
   },
 };
 
