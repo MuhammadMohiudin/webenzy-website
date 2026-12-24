@@ -16,7 +16,7 @@ const CONFIG = {
   // Paste each full link between the quotes, e.g.
   // instagram: 'https://www.instagram.com/webenzy',
   social: {
-    instagram: '',
+    instagram: 'https://www.instagram.com/webenzy.digital?cnvx=ajRjMzVyazNpanhv',
     facebook: '',
     linkedin: '',
   },
