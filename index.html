@@ -11,7 +11,7 @@
   <meta property="og:description" content="Design, development, AI and marketing from one creative tech team.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=16">
 </head>
 <body>
 
@@ -57,7 +57,7 @@
       <nav class="nav" id="nav" aria-label="Main">
         <a href="#services">Services</a>
         <a href="#how-it-works">How it works</a>
-        <a href="#faq">FAQ</a>
+        <a href="#faq">Ask us</a>
         <a class="btn nav__cta" href="#contact">Get a quote</a>
       </nav>
 
@@ -81,17 +81,7 @@
         </div>
 
         <div class="scene" aria-hidden="true">
-          <span class="scene__globe"></span>
-          <span class="scene__ring ring float--slow float"></span>
-          <span class="scene__orb1 orb orb--sky float"></span>
-          <span class="scene__orb2 orb float float--slow"></span>
-          <span class="scene__cube cube"></span>
-          <span class="scene__capsule capsule"></span>
-          <span class="scene__dot orb orb--soft"></span>
-          <div class="scene__browser"><div class="dots"><i></i><i></i><i></i></div><div class="banner"></div><div class="line"></div><div class="line line--short"></div><div class="button"></div></div>
-          <img class="scene__character" src="assets/vision-character.webp" alt="" width="554" height="1000">
-          <div class="scene__bubble float float--slow"><span class="tile"><svg><use href="#i-agent"/></svg></span><div><b>AI reply sent</b><span>Booking confirmed for 4 pm</span></div></div>
-          <div class="scene__badge float"><i><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></i><b>New customer!</b></div>
+          <iframe class="scene__portfolio" src="assets/hero-animation.html?embed" title="Animation: a website being designed, built, automated and grown" tabindex="-1" scrolling="no" loading="eager"></iframe>
         </div>
       </div>
     </section>
@@ -105,13 +95,11 @@
     <section class="intro" id="intro">
       <div class="container">
         <div class="section-head section-head--center">
-          <span class="label">Intro video</span>
           <h2 class="h2">Meet <span class="blue">Webenzy</span></h2>
           <p class="lead">Who we are and how we help businesses grow, in one minute.</p>
         </div>
         <div class="intro__frame">
-          <!-- To change the video, replace assets/video/webenzy-intro.mp4 with a file of the same name -->
-          <video controls preload="none" playsinline poster="assets/video/webenzy-intro-poster.jpg">
+          <video controls autoplay loop muted playsinline preload="auto" poster="assets/video/webenzy-intro-poster.jpg">
             <source src="assets/video/webenzy-intro.mp4" type="video/mp4">
           </video>
         </div>
@@ -203,20 +191,29 @@
           <p class="lead">A simple process from first chat to launch day, and beyond.</p>
         </div>
         <div class="steps-wrap">
-          <svg class="steps__path" viewBox="0 0 900 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C150 -10 300 70 450 30S750 -10 900 30" stroke="#9fb2f8" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke"/></svg>
+          <svg class="steps__path" viewBox="0 0 900 60" preserveAspectRatio="none" aria-hidden="true"><path d="M52 30C150 -10 300 70 398 30M502 30C600 -10 750 70 848 30" stroke="#9fb2f8" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke"/></svg>
           <ol class="steps">
-          <li>
-            <span class="steps__num">1</span>
-            <div class="steps__card"><span class="tile tile--white tile--sm"><svg><use href="#i-chat"/></svg></span><h3>Tell us your goals</h3><p>We talk through your business, your customers and your goals.</p></div>
-          </li>
-          <li>
-            <span class="steps__num">2</span>
-            <div class="steps__card"><span class="tile tile--white tile--sm"><svg><use href="#i-design"/></svg></span><h3>We design and build</h3><p>You see progress along the way and give feedback until it feels right.</p></div>
-          </li>
-          <li>
-            <span class="steps__num">3</span>
-            <div class="steps__card"><span class="tile tile--white tile--sm"><svg><use href="#i-rocket"/></svg></span><h3>Launch and grow</h3><p>We launch your project and stay on hand to support, improve and grow it.</p></div>
-          </li>
+            <li>
+              <div class="steps__card">
+                <span class="steps__num" aria-hidden="true">1</span>
+                <h3>Tell us your goals</h3>
+                <p>We talk through your business, your customers and what you want to achieve.</p>
+              </div>
+            </li>
+            <li>
+              <div class="steps__card">
+                <span class="steps__num" aria-hidden="true">2</span>
+                <h3>We design and build</h3>
+                <p>You see progress along the way and give feedback until it feels right.</p>
+              </div>
+            </li>
+            <li>
+              <div class="steps__card">
+                <span class="steps__num" aria-hidden="true">3</span>
+                <h3>Launch and grow</h3>
+                <p>We launch your project and stay on hand to support, improve and grow it.</p>
+              </div>
+            </li>
           </ol>
         </div>
       </div>
@@ -293,35 +290,36 @@
     <section class="section faq" id="faq">
       <div class="container faq__inner">
         <div>
-          <span class="label">FAQ</span>
-          <h2 class="h2">Common <span class="blue">questions</span></h2>
+          <span class="label">Ask Ollie</span>
+          <h2 class="h2">Ask us <span class="blue">anything</span></h2>
           <div class="curious">
-            <h3>Still curious?</h3>
-            <p>Can’t find your answer? Send us a message and we’ll reply within one business day.</p>
-            <a class="btn btn--sm" href="#contact">Ask us anything</a>
+            <h3>Need a person?</h3>
+            <p>Send us a message and our team will reply within one business day.</p>
+            <a class="btn btn--sm" href="#contact">Contact our team</a>
           </div>
         </div>
-        <div class="faq__list">
-          <details open>
-            <summary>Do you only build websites?</summary>
-            <p>No. We also design and build apps, create AI automations and assistants, run social media, and test everything with careful QA, so you can work with one team for everything digital.</p>
-          </details>
-          <details>
-            <summary>How much does it cost?</summary>
-            <p>Every business is different, so we don’t have fixed prices. Tell us what you need and we’ll send you a clear quote that fits your goals and budget.</p>
-          </details>
-          <details>
-            <summary>How long does a project take?</summary>
-            <p>Most small business websites take two to four weeks. For apps and AI projects, we agree on a clear timeline with you before we start.</p>
-          </details>
-          <details>
-            <summary>Can I update my website myself later?</summary>
-            <p>Yes. Tell us which parts you want to edit yourself and we’ll set that up when we build it.</p>
-          </details>
-          <details>
-            <summary>Do you work with clients in other countries?</summary>
-            <p>Yes. We work online, so we can work with businesses anywhere in the world.</p>
-          </details>
+        <div class="faq__chat">
+          <div class="chat__header">
+            <span class="chat__avatar" aria-hidden="true">W</span>
+            <div><strong>Ollie</strong><span>Webenzy’s virtual assistant</span></div>
+            <span class="chat__status">Online</span>
+          </div>
+          <div class="chat__messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+            <div class="chat__message chat__message--bot">
+              <span class="chat__sender">Ollie</span>
+              <p>Hi, I’m Ollie! I can help with our services, project costs, timelines, website updates and more. What would you like to know?</p>
+            </div>
+          </div>
+          <div class="chat__suggestions" aria-label="Suggested questions">
+            <button type="button" class="chat__suggestion">What services do you offer?</button>
+            <button type="button" class="chat__suggestion">How much does a website cost?</button>
+            <button type="button" class="chat__suggestion">How long does a project take?</button>
+          </div>
+          <form class="chat__form" id="chat-form">
+            <label class="sr-only" for="chat-input">Your question</label>
+            <input id="chat-input" name="question" type="text" placeholder="Type your question..." maxlength="500" autocomplete="off" required>
+            <button class="btn btn--sm chat__send" type="submit">Send</button>
+          </form>
         </div>
       </div>
     </section>
@@ -412,7 +410,7 @@
           <a href="#how-it-works">How it works</a>
           <a href="#who-we-work-with">Who we work with</a>
           <a href="#vision">Our vision</a>
-          <a href="#faq">FAQ</a>
+          <a href="#faq">Ask us</a>
         </div>
         <div class="footer__col">
           <h3>Contact</h3>
@@ -425,6 +423,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=11"></script>
 </body>
 </html>
